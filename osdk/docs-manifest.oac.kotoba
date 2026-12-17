@@ -1,0 +1,24 @@
+; Markdown Documentation OaC Manifest for cloud-itonami/app-itonami-cloud-itonami-assoc-5010-nor-rederiforbundet
+; Metadata + SHA-256 index only (full-text-held: false, ADR-0093 safe).
+
+(ontology cloud.itonami.assoc5010norrederiforbundet.docs
+  (:version 1)
+  (:schema-version "kotoba/oac/v1")
+  (:authority "cloud-itonami/app-itonami-cloud-itonami-assoc-5010-nor-rederiforbundet")
+  (:imports ["lang/ontology-as-code.kotoba" "west-manifest/docs/process-cycle/ontology/oac/governance-core.kotoba"])
+  (:md-count 2)
+  (:full-text-held false)
+
+  (instance :gov/DocumentationArtifact :md/doc-1
+    (:md/path "README.md")
+    (:md/role :readme)
+    (:md/bytes 4851)
+    (:md/sha256 "6034c42285ead35c8a67df0ad4800b87b254ec928828784275ec5d31d5f64142"))
+
+  (instance :gov/DocumentationArtifact :md/doc-2
+    (:md/path "docs/adr/0001-kotoba-source-authority.md")
+    (:md/role :adr)
+    (:md/bytes 816)
+    (:md/sha256 "1d77475fadfe63e6048276cf562dcd4b86fbe7d090e38bdcd6724b4c33e3afe4"))
+
+)
