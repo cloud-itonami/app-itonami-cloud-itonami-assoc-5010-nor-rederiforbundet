@@ -1,8 +1,7 @@
 import type { PropertyDef as $PropertyDef } from '@osdk/client';
 import { $osdkMetadata } from '../../OntologyMetadata.js';
 import type { $ExpectedClientVersion } from '../../OntologyMetadata.js';
-import type { AssociationEntity } from './AssociationEntity.js';
-import type { IndustryRule } from './IndustryRule.js';
+import type { Assoc5010NorRederiforbundetSchemeEntry } from './Assoc5010NorRederiforbundetSchemeEntry.js';
 import type {
   PropertyKeys as $PropertyKeys,
   ObjectTypeDefinition as $ObjectTypeDefinition,
@@ -16,35 +15,34 @@ import type {
   SingleLinkAccessor as $SingleLinkAccessor,
 } from '@osdk/client';
 
-export namespace MemberOrganization {
+export namespace Assoc5010NorRederiforbundetReceipt {
   export type PropertyKeys =
-    | 'annualRevenue'
+    | 'canonicalTargetId'
     | 'createdAt'
     | 'egressPermitted'
-    | 'entityId'
     | 'executionMode'
     | 'governanceStatus'
-    | 'joinedDate'
-    | 'memberId'
-    | 'membershipTier'
-    | 'organizationName'
-    | 'registrationPort'
+    | 'ontologyVerificationState'
+    | 'receiptId'
+    | 'repositoryAnchorId'
+    | 'rootCid'
+    | 'schemeEntryId'
+    | 'storageBackend'
     | 'updatedAt'
     | 'validationDigest'
-    | 'vesselCount';
+    | 'verifiedAt';
 
   export interface Links {
-    readonly memberAssociation: $SingleLinkAccessor<AssociationEntity>;
-    readonly subjectRules: IndustryRule.ObjectSet;
+    readonly schemeEntry: $SingleLinkAccessor<Assoc5010NorRederiforbundetSchemeEntry>;
   }
 
   export interface Props {
     /**
      *   property status: active
      *
-     *   display name: 'AnnualRevenue'
+     *   display name: 'CanonicalTargetId'
      */
-    readonly annualRevenue: $PropType['double'] | undefined;
+    readonly canonicalTargetId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -60,12 +58,6 @@ export namespace MemberOrganization {
     /**
      *   property status: active
      *
-     *   display name: 'EntityId'
-     */
-    readonly entityId: $PropType['string'] | undefined;
-    /**
-     *   property status: active
-     *
      *   display name: 'ExecutionMode'
      */
     readonly executionMode: $PropType['string'] | undefined;
@@ -78,33 +70,39 @@ export namespace MemberOrganization {
     /**
      *   property status: active
      *
-     *   display name: 'JoinedDate'
+     *   display name: 'OntologyVerificationState'
      */
-    readonly joinedDate: $PropType['timestamp'] | undefined;
+    readonly ontologyVerificationState: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'MemberId'
+     *   display name: 'ReceiptId'
      */
-    readonly memberId: $PropType['string'];
+    readonly receiptId: $PropType['string'];
     /**
      *   property status: active
      *
-     *   display name: 'MembershipTier'
+     *   display name: 'RepositoryAnchorId'
      */
-    readonly membershipTier: $PropType['string'] | undefined;
+    readonly repositoryAnchorId: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'OrganizationName'
+     *   display name: 'RootCid'
      */
-    readonly organizationName: $PropType['string'] | undefined;
+    readonly rootCid: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
-     *   display name: 'RegistrationPort'
+     *   display name: 'SchemeEntryId'
      */
-    readonly registrationPort: $PropType['string'] | undefined;
+    readonly schemeEntryId: $PropType['string'] | undefined;
+    /**
+     *   property status: active
+     *
+     *   display name: 'StorageBackend'
+     */
+    readonly storageBackend: $PropType['string'] | undefined;
     /**
      *   property status: active
      *
@@ -120,41 +118,44 @@ export namespace MemberOrganization {
     /**
      *   property status: active
      *
-     *   display name: 'VesselCount'
+     *   display name: 'VerifiedAt'
      */
-    readonly vesselCount: $PropType['integer'] | undefined;
+    readonly verifiedAt: $PropType['timestamp'] | undefined;
   }
   export type StrictProps = Props;
 
-  export interface ObjectSet extends $ObjectSet<MemberOrganization, MemberOrganization.ObjectSet> {}
+  export interface ObjectSet extends $ObjectSet<
+    Assoc5010NorRederiforbundetReceipt,
+    Assoc5010NorRederiforbundetReceipt.ObjectSet
+  > {}
 
   export type OsdkInstance<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MemberOrganization.Props = keyof MemberOrganization.Props,
-  > = $Osdk.Instance<MemberOrganization, OPTIONS, K>;
+    K extends keyof Assoc5010NorRederiforbundetReceipt.Props = keyof Assoc5010NorRederiforbundetReceipt.Props,
+  > = $Osdk.Instance<Assoc5010NorRederiforbundetReceipt, OPTIONS, K>;
 
   /** @deprecated use OsdkInstance */
   export type OsdkObject<
     OPTIONS extends never | '$rid' = never,
-    K extends keyof MemberOrganization.Props = keyof MemberOrganization.Props,
+    K extends keyof Assoc5010NorRederiforbundetReceipt.Props = keyof Assoc5010NorRederiforbundetReceipt.Props,
   > = OsdkInstance<OPTIONS, K>;
 }
 
-export interface MemberOrganization extends $ObjectTypeDefinition {
+export interface Assoc5010NorRederiforbundetReceipt extends $ObjectTypeDefinition {
   osdkMetadata: typeof $osdkMetadata;
   type: 'object';
-  apiName: 'MemberOrganization';
-  primaryKeyApiName: 'memberId';
+  apiName: 'Assoc5010NorRederiforbundetReceipt';
+  primaryKeyApiName: 'receiptId';
   primaryKeyType: 'string';
   __DefinitionMetadata?: {
-    objectSet: MemberOrganization.ObjectSet;
-    props: MemberOrganization.Props;
-    linksType: MemberOrganization.Links;
-    strictProps: MemberOrganization.StrictProps;
-    requiredProps: 'memberId';
-    apiName: 'MemberOrganization';
-    description: 'A shipping company or maritime organization that is a member of the association.';
-    displayName: 'Member Organization';
+    objectSet: Assoc5010NorRederiforbundetReceipt.ObjectSet;
+    props: Assoc5010NorRederiforbundetReceipt.Props;
+    linksType: Assoc5010NorRederiforbundetReceipt.Links;
+    strictProps: Assoc5010NorRederiforbundetReceipt.StrictProps;
+    requiredProps: 'receiptId';
+    apiName: 'Assoc5010NorRederiforbundetReceipt';
+    description: 'Content-addressed CARv2 / B2 persistence receipt for ASSOC-5010-NOR-REDERIFORBUNDET.';
+    displayName: 'ASSOC-5010-NOR-REDERIFORBUNDET Yataverse Receipt';
     icon: {
       type: 'blueprint';
       color: '#2D72D2';
@@ -162,25 +163,24 @@ export interface MemberOrganization extends $ObjectTypeDefinition {
     };
     implements: [];
     interfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     inverseInterfaceMap: {
-      DomainGovernedArtifact: {};
+      'gov.DomainGovernedArtifact': {};
     };
     links: {
-      memberAssociation: $ObjectMetadata.Link<AssociationEntity, false>;
-      subjectRules: $ObjectMetadata.Link<IndustryRule, true>;
+      schemeEntry: $ObjectMetadata.Link<Assoc5010NorRederiforbundetSchemeEntry, false>;
     };
     pluralDisplayName: '';
-    primaryKeyApiName: 'memberId';
+    primaryKeyApiName: 'receiptId';
     primaryKeyType: 'string';
     properties: {
       /**
        *   property status: active
        *
-       *   display name: 'AnnualRevenue'
+       *   display name: 'CanonicalTargetId'
        */
-      annualRevenue: $PropertyDef<'double', 'nullable', 'single'>;
+      canonicalTargetId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -196,12 +196,6 @@ export interface MemberOrganization extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'EntityId'
-       */
-      entityId: $PropertyDef<'string', 'nullable', 'single'>;
-      /**
-       *   property status: active
-       *
        *   display name: 'ExecutionMode'
        */
       executionMode: $PropertyDef<'string', 'nullable', 'single'>;
@@ -214,33 +208,39 @@ export interface MemberOrganization extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'JoinedDate'
+       *   display name: 'OntologyVerificationState'
        */
-      joinedDate: $PropertyDef<'timestamp', 'nullable', 'single'>;
+      ontologyVerificationState: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'MemberId'
+       *   display name: 'ReceiptId'
        */
-      memberId: $PropertyDef<'string', 'non-nullable', 'single'>;
+      receiptId: $PropertyDef<'string', 'non-nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'MembershipTier'
+       *   display name: 'RepositoryAnchorId'
        */
-      membershipTier: $PropertyDef<'string', 'nullable', 'single'>;
+      repositoryAnchorId: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'OrganizationName'
+       *   display name: 'RootCid'
        */
-      organizationName: $PropertyDef<'string', 'nullable', 'single'>;
+      rootCid: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
-       *   display name: 'RegistrationPort'
+       *   display name: 'SchemeEntryId'
        */
-      registrationPort: $PropertyDef<'string', 'nullable', 'single'>;
+      schemeEntryId: $PropertyDef<'string', 'nullable', 'single'>;
+      /**
+       *   property status: active
+       *
+       *   display name: 'StorageBackend'
+       */
+      storageBackend: $PropertyDef<'string', 'nullable', 'single'>;
       /**
        *   property status: active
        *
@@ -256,25 +256,27 @@ export interface MemberOrganization extends $ObjectTypeDefinition {
       /**
        *   property status: active
        *
-       *   display name: 'VesselCount'
+       *   display name: 'VerifiedAt'
        */
-      vesselCount: $PropertyDef<'integer', 'nullable', 'single'>;
+      verifiedAt: $PropertyDef<'timestamp', 'nullable', 'single'>;
     };
-    rid: 'ri.MemberOrganization';
+    rid: 'ri.Assoc5010NorRederiforbundetReceipt';
     status: 'ACTIVE';
-    titleProperty: 'memberId';
+    titleProperty: 'receiptId';
     type: 'object';
     visibility: undefined;
   };
 }
 
-export const MemberOrganization = {
+export const Assoc5010NorRederiforbundetReceipt = {
   type: 'object',
-  apiName: 'MemberOrganization',
+  apiName: 'Assoc5010NorRederiforbundetReceipt',
   osdkMetadata: $osdkMetadata,
-  primaryKeyApiName: 'memberId',
+  primaryKeyApiName: 'receiptId',
   primaryKeyType: 'string',
   internalDoNotUseMetadata: {
-    rid: 'ri.MemberOrganization',
+    rid: 'ri.Assoc5010NorRederiforbundetReceipt',
   },
-} satisfies MemberOrganization & { internalDoNotUseMetadata: { rid: string } } as MemberOrganization;
+} satisfies Assoc5010NorRederiforbundetReceipt & {
+  internalDoNotUseMetadata: { rid: string };
+} as Assoc5010NorRederiforbundetReceipt;

@@ -1,6 +1,6 @@
-export { AssociationEntity } from './objects/AssociationEntity.js';
-export { AuditLedgerRecord } from './objects/AuditLedgerRecord.js';
-export { ComplianceFact } from './objects/ComplianceFact.js';
-export { IndustryRule } from './objects/IndustryRule.js';
-export { MemberOrganization } from './objects/MemberOrganization.js';
-export { RegulatoryHistoryEntry } from './objects/RegulatoryHistoryEntry.js';
+export { Assoc5010NorRederiforbundetConceptNode } from './objects/Assoc5010NorRederiforbundetConceptNode.js';
+export { Assoc5010NorRederiforbundetCrosswalkEdge } from './objects/Assoc5010NorRederiforbundetCrosswalkEdge.js';
+export { Assoc5010NorRederiforbundetReceipt } from './objects/Assoc5010NorRederiforbundetReceipt.js';
+export { Assoc5010NorRederiforbundetSchemeEntry } from './objects/Assoc5010NorRederiforbundetSchemeEntry.js';
+export { RepositoryAnchor } from './objects/RepositoryAnchor.js';
+export { BunruiTaikeiScheme } from './objects/BunruiTaikeiScheme.js';

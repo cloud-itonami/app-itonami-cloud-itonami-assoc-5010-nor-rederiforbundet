@@ -1,42 +1,34 @@
 {
   "ontologyRid": "ri.ontology.main.ontology.cloud-itonami-app-itonami-cloud-itonami-assoc-50-v1",
   "ontologyApiName": "cloudItonamiAppItonamiCloudItonamiAssoc5010NorRe",
-  "ontologySha256": "9b7b43509aa18d32f67c1b67a14d40215fb43a62382a13f10423f16bab611e8c",
-  "ontologyMetadataSha256": "3bf281fcdda08ae9fcc5988e9d5e37faf14ed3eecd16a7976caabea8e49b9273",
-  "sdkTreeSha256": "c537c265f0a76b8d93cc00f4f751fdf4ff1f7ab99184c62651ae20c292978743",
-  "fileCount": 19,
+  "ontologySha256": "add85337fb5f43409e461f2993af5c5070b15a8d7fab7db66c8e42ce2620a818",
+  "ontologyMetadataSha256": "8f500957b4112afbc24119634632edccaa27b5f4b9151963b1a871748fe50f32",
+  "sdkTreeSha256": "2939bc8afefc181ca7b22f4368971f694e289234d55b46ca0e3ffe7f915058ae",
+  "fileCount": 17,
   "files": [
     {
       "path": "sdk/OntologyMetadata.ts",
-      "sha256": "65c23434f757df387d79bc180468b583dd97639f1c7cf85e67a4c49d4cc85c1c"
+      "sha256": "68827fcbcaea95e0782d52159d997782abb018adca13e56a14fcc67d35331e9d"
     },
     {
       "path": "sdk/index.ts",
-      "sha256": "1271529b0b40278db244a61cfd9c3bed679e1f0e09eb9bc1d6f0ecf1a3bc9ef8"
+      "sha256": "e0bec04193f6002f6085ef9e0526ed16e3b83b2073e3a4947ad074be5545a645"
     },
     {
       "path": "sdk/ontology/actions.ts",
-      "sha256": "1b09f3ec12c4e6d622d541f853811b67a512b2a9d7d626bd16494073da2a64df"
+      "sha256": "086a4b07bcb80a462cb8cf34ac93f890d7179780e6a469707329754b1a516aef"
     },
     {
-      "path": "sdk/ontology/actions/amendExistingRule.ts",
-      "sha256": "0493b047ebf841726d71ccaaf4c2a4f7b91cc78d6b7ee6e14af423caab15e847"
+      "path": "sdk/ontology/actions/confirmTaxonomyScheme.ts",
+      "sha256": "b470c0ee0b80ebef6538f21cf9e7b95002e667228bcde3237d39fe6ebe8f73d8"
     },
     {
-      "path": "sdk/ontology/actions/recordComplianceAudit.ts",
-      "sha256": "37ea4e0f362d5a5b7265a264dd90fd717cd0eb3a1541fa8bf7d89ab7fa4f084e"
+      "path": "sdk/ontology/actions/recordCrosswalkEdge.ts",
+      "sha256": "dc6a0f822fda914b6d50aca76bf1002d4477425bc920e40ae3ede078c4ae10b7"
     },
     {
-      "path": "sdk/ontology/actions/registerNewIndustryRule.ts",
-      "sha256": "3e9389165a3193e70f89e9d97b65f43aa976d57317f826d29d46b7261a2eedb2"
-    },
-    {
-      "path": "sdk/ontology/actions/sealAuditLedgerEntry.ts",
-      "sha256": "25a6b13fc8341a3cd2738cf4607dfd8f5e034d3de7e0c25ca7478998a6eaf193"
-    },
-    {
-      "path": "sdk/ontology/actions/updateMemberStatus.ts",
-      "sha256": "45084dbffd270029e1270386ac5be873017a593856bffc38426231857e190507"
+      "path": "sdk/ontology/actions/registerConceptNode.ts",
+      "sha256": "466adf0c99fb39e0aa1e590fd88a0e757e93f3728076e0af65f46ddac8f2d954"
     },
     {
       "path": "sdk/ontology/agents.ts",
@@ -48,35 +40,35 @@
     },
     {
       "path": "sdk/ontology/interfaces/DomainGovernedArtifact.ts",
-      "sha256": "2175e9d5729ba50d12b94e3813e96c15b13a3bcf2ec381a386623798f5fa4e6a"
+      "sha256": "ac53fde8353c9801d02af7d3d3bfeb11ad11ae20d715e847a3bde7fb8a24ea8b"
     },
     {
       "path": "sdk/ontology/objects.ts",
-      "sha256": "f1bbb8a1ee91434de7b4f6c177ac10596d03f97d68770c11ac479d8a2a4aaed2"
+      "sha256": "c933e2bed8522fd6aeac533b87d250875e99af0178a7fa01d04511290d3de315"
     },
     {
-      "path": "sdk/ontology/objects/AssociationEntity.ts",
-      "sha256": "4b9d60ec2daddcc68a39ef42bbb358b788fb0a29a24d03f25406b02dba741996"
+      "path": "sdk/ontology/objects/Assoc5010NorRederiforbundetConceptNode.ts",
+      "sha256": "86d64d4c1b8e91f307df4606f170649d407812c892a939deb20a557e2b48de1c"
     },
     {
-      "path": "sdk/ontology/objects/AuditLedgerRecord.ts",
-      "sha256": "d640db66589e9181654b137ebdb5a06a7beab355b9ccccd1e95633862c051b43"
+      "path": "sdk/ontology/objects/Assoc5010NorRederiforbundetCrosswalkEdge.ts",
+      "sha256": "642df73df32a2f3159ce2759e7a8b1f6a1bc56dd4cd632f4bc71445cff8cbc59"
     },
     {
-      "path": "sdk/ontology/objects/ComplianceFact.ts",
-      "sha256": "d22294038901f826b8fb3bf35e628a1a934f72656622977921e8564311c82871"
+      "path": "sdk/ontology/objects/Assoc5010NorRederiforbundetReceipt.ts",
+      "sha256": "1004d847c6f57d5a58a9b1b8ca6c22f68b5e29c54ddf35b04c60eed3d3080e2c"
     },
     {
-      "path": "sdk/ontology/objects/IndustryRule.ts",
-      "sha256": "d83d53da6a32c9415e19e6d1b96afb6c625b521a5becfbe3aabe52f4cf1ffbd9"
+      "path": "sdk/ontology/objects/Assoc5010NorRederiforbundetSchemeEntry.ts",
+      "sha256": "acc0985394eb42bd5f9c8dc1bd4ac0b926a90e352c675069964f11301d8af218"
     },
     {
-      "path": "sdk/ontology/objects/MemberOrganization.ts",
-      "sha256": "a17334474ad0cee10ce471747aa287947c86c14d353eae019f2d8322d039f20d"
+      "path": "sdk/ontology/objects/BunruiTaikeiScheme.ts",
+      "sha256": "2e06e0142e263b42ccaae88d7fda7e8867b1af834da323ccde52bca2d00e9106"
     },
     {
-      "path": "sdk/ontology/objects/RegulatoryHistoryEntry.ts",
-      "sha256": "e5f9a3ce3f10e97a3d40f8db67f6cfff9dd43705d2bf6961af2ccaec6b8d7323"
+      "path": "sdk/ontology/objects/RepositoryAnchor.ts",
+      "sha256": "4de5e03df2f20fb243de58b8146ffff6bb016e029fc31b67e87361fa3988efb8"
     },
     {
       "path": "sdk/ontology/queries.ts",
